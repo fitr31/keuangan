@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keuangan - Selamat Datang</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #E0F2F1, #B2DFDB);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            background: rgb(146, 152, 230);
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .header {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            color: #666;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .code-icon {
+            width: 24px;
+            height: 24px;
+            background: #47417e;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Illustration Section */
+        .illustration-section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            background: #E8F5E8;
+        }
+
+        .school-building {
+            width: 280px;
+            height: 200px;
+            background: white;
+            border-radius: 15px;
+            position: relative;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: #4CAF50;
+        }
+
+        .building-details {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+        }
+
+        .tree {
+            width: 20px;
+            height: 20px;
+            background: #47417e;
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .tree::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 12px;
+            background: #8D6E63;
+        }
+
+        /* Content Section */
+        .content-section {
+            padding: 40px 30px;
+            text-align: center;
+            background: white;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        /* Button */
+        .get-started-btn {
+            width: 100%;
+            padding: 16px;
+            background: #47417e;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+        }
+
+        .get-started-btn:hover {
+            background: #47417e;
+        }
+
+        .get-started-btn:active {
+            transform: translateY(1px);
+        }
+
+        /* Decorative elements */
+        .grass {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 20px;
+            background: linear-gradient(to top, #3a5783, #3173a8);
+            border-radius: 0 0 15px 15px;
+        }
+
+        .lamppost {
+            position: absolute;
+            bottom: 20px;
+            width: 4px;
+            height: 30px;
+            background: #666;
+        }
+
+        .lamppost::before {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 8px;
+            background: #FFD700;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #FFD700;
+        }
+
+        .lamppost.left {
+            left: 20px;
+        }
+
+        .lamppost.right {
+            right: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="brand">Stitch Design</div>
+            <div class="code-icon">&lt;/&gt;</div>
+        </div>
+
+        <!-- Illustration Section -->
+        <div class="illustration-section">
+            <div class="school-building">
+                🏫
+                <div class="building-details">
+                    <div class="tree"></div>
+                    <div class="tree"></div>
+                    <div class="tree"></div>
+                </div>
+                <div class="grass"></div>
+                <div class="lamppost left"></div>
+                <div class="lamppost right"></div>
+            </div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content-section">
+            <h1 class="title">Manage Your Boarding<br>School Bills</h1>
+            <p class="description">
+                Easily track and pay your boarding school fees<br>
+                with our app. Stay updated on payment<br>
+                schedules and manage your account<br>
+                effortlessly.
+            </p>
+            <button class="get-started-btn" onclick="goToLogin()">Get Started</button>
+        </div>
+    </div>
+
+    <script>
+        function goToLogin() {
+            // Navigate to the login/profile page
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>
